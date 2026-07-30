@@ -10,12 +10,12 @@ describe('calculateTotal', () => {
     expect(calculateTotal([5, 5])).toBe(10);
   });
 
-  // Caso limite: array vacio. Un carrito sin productos no deberia tener nada que sumar.
+  
   test('calculateTotal con un array vacio debe devolver 0 porque no hay precios que sumar', () => {
     expect(calculateTotal([])).toBe(0);
   });
 
-  // Caso limite: array de un solo elemento.
+ 
   test('calculateTotal con [42] debe devolver 42 porque es el unico precio en el array', () => {
     expect(calculateTotal([42])).toBe(42);
   });
