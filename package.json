@@ -1,0 +1,12 @@
+{
+  "name": "taller-testing",
+  "version": "1.0.0",
+  "description": "Taller de pruebas unitarias y TDD con Jest",
+  "main": "cart.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
